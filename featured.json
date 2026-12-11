@@ -19,6 +19,14 @@
       "url": "https://mypointe.churchcenter.com/registrations/events/3826859"
     },
     {
+      "id": "light-up-the-park-2026",
+      "title": "Light Up The Park",
+      "dateLabel": "December 19",
+      "description": "A free holiday night for the whole family at Fay Lake Wilderness Park, 4 to 8 PM. Bounce houses, train rides, hot cocoa and cookies, crafts, and The Polar Express under the stars. PJs encouraged!",
+      "imageUrl": "https://raw.githubusercontent.com/pastorderek81/pointe-content/main/images/53713329c4c16c5c.jpg",
+      "url": "https://mypointe.churchcenter.com/registrations/events/4057895"
+    },
+    {
       "id": "christmas-eve-2026",
       "title": "Christmas Eve at The Pointe",
       "dateLabel": "December 24",
@@ -27,12 +35,36 @@
       "url": "https://mypointe.churchcenter.com/registrations/events/4009825"
     },
     {
+      "id": "starting-pointe-jan-2027",
+      "title": "Starting Pointe",
+      "dateLabel": "January 10",
+      "description": "Get to know the story, vision, and values of The Pointe, and learn how you can get involved and serve. Sunday at 12:30 PM in the Auditorium, about an hour.",
+      "imageUrl": "https://raw.githubusercontent.com/pastorderek81/pointe-content/main/images/e52ab2abbef15bd1.jpg",
+      "url": "https://mypointe.churchcenter.com/registrations/events/4083058"
+    },
+    {
+      "id": "welcome-party-jan-2027",
+      "title": "Welcome Party",
+      "dateLabel": "January 12",
+      "description": "New around here? Meet our staff, grab dinner, and get connected. Tuesday at 6:30 PM at The Pointe. We can't wait to meet you!",
+      "imageUrl": "https://raw.githubusercontent.com/pastorderek81/pointe-content/main/images/347e263d997d9418.jpg",
+      "url": "https://mypointe.churchcenter.com/registrations/events/4080243"
+    },
+    {
       "id": "rock-the-universe-2027",
       "title": "Rock The Universe 2027",
       "dateLabel": "January 22-24",
       "description": "Pointe Youth is headed to Florida's biggest Christian music festival at Universal Orlando. A $75 deposit holds your student's spot, and only 50 are available. Final payments are due January 11.",
       "imageUrl": "https://raw.githubusercontent.com/pastorderek81/pointe-content/main/images/074c5687cdcd7acc.jpg",
       "url": "https://mypointe.churchcenter.com/registrations/events/3694196"
+    },
+    {
+      "id": "connect-night-2027",
+      "title": "Connect Night",
+      "dateLabel": "January 26",
+      "description": "Find your people! Meet our group leaders, explore Groups and ways to serve, and take your next step into community. Tuesday at 6:30 PM, light refreshments provided.",
+      "imageUrl": "https://raw.githubusercontent.com/pastorderek81/pointe-content/main/images/2d4fbb48efd0ade5.jpg",
+      "url": "https://mypointe.churchcenter.com/registrations/events/4080311"
     }
   ],
   "groupsHero": {
